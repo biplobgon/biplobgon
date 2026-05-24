@@ -1,7 +1,14 @@
 <h1 align="center">Hi 👋, I'm Biplob Gon</h1>
-<h3 align="center">🚀 Data Scientist | AI Systems Builder | Automotive • FinTech • E-Commerce • Marketing • Consulting 
-<h3 align="center">  Agentic AI • Time-Series • Decision Intelligence</h3>
 
+<h3 align="center">
+🚀 Data Scientist | Applied AI Engineer | Enterprise GenAI Systems | Agentic AI | Decision Intelligence 
+<h3 align="center">  Automotive • FinTech • E-Commerce • Marketing • Consulting</h3>
+
+<h4 align="center">
+Building production-grade AI systems across domains using LLMs, RAG pipelines, forecasting, optimization, and scalable cloud-native AI infrastructure.
+</h4>
+
+---
 
 <p align="center">
   <a href="https://github.com/biplobgon">
@@ -20,12 +27,124 @@
 
 ---
 
-## 🧠 About Me
+# 🧠 About Me
 
-- 🔹 Building **scalable AI/ML systems** across Automotive, E-commerce, Fintech & Gaming  
-- 🔹 Specialized in **time-series forecasting, pricing optimization, behavioral modeling & LLM systems**  
-- 🔹 Passionate about **real-world decision intelligence systems (not just models)**  
-- 🔹 Currently working on **Core Warranty AI Modeling @ Ford**
+I am an Applied AI Engineer and Data Scientist with 5+ years of experience designing enterprise-scale AI systems across Automotive, FinTech, E-Commerce, Marketing, and Decision Intelligence domains.
+
+My work focuses on:
+- Agentic AI Systems
+- Retrieval-Augmented Generation (RAG)
+- Forecasting & Optimization
+- Statistical Learning
+- Enterprise NLP Systems
+- AI-Driven Decision Intelligence
+- Scalable Cloud-Native ML Infrastructure
+
+Currently working on enterprise Warranty AI systems at Ford Motor Company, contributing to:
+- AI-powered forecasting
+- Warranty optimization
+- Experimentation frameworks
+- Enterprise analytics
+- Agentic AI initiatives
+
+I am particularly interested in building:
+- AI systems that reason and take actions
+- Financial & optimization intelligence systems
+- Multi-agent orchestration frameworks
+- Enterprise RAG architectures
+- Production-grade AI infrastructure
+
+---
+
+# ⚡ Core Expertise
+
+🚗 Automotive AI  
+💳 FinTech Risk Intelligence  
+🛒 E-Commerce Decision Systems  
+📊 Marketing Analytics & MMM  
+🤖 Agentic AI & Enterprise GenAI  
+📈 Forecasting & Optimization  
+🧠 NLP & LLM Systems  
+☁️ Cloud-Native AI Infrastructure
+
+---
+
+# ⭐ Featured Enterprise AI Projects
+
+| # | Project | Key Business Question | Tech Stack | Domain |
+|---|---------|----------------------|------------|--------|
+| 1 | 🚗 [Warranty Intelligence Agent](https://github.com/biplobgon/warranty-intelligence-agent) | How can we reduce warranty costs through intelligent failure pattern detection and predictive forecasting? | LangGraph, LangChain, Vertex AI, Pinecone, FastAPI, BigQuery | Automotive |
+| 2 | 💰 [Financial RAG Research Assistant](https://github.com/biplobgon/financial-rag-assistant) | How can we extract actionable investment insights from unstructured financial documents? | LlamaIndex, LangChain, ChromaDB, FastAPI, HuggingFace | FinTech |
+| 3 | 📈 [Autonomous Pricing Optimizer](https://github.com/biplobgon/autonomous-pricing-copilot) | What is the optimal price point that maximizes revenue considering elasticity and dynamics? | Python, XGBoost, PyTorch, FastAPI, LLMs, Vector Search | E-Commerce |
+| 4 | 🧠 [Enterprise RAG Template](https://github.com/biplobgon/enterprise-rag-template) | How to build scalable, production-grade retrieval systems for corporate knowledge? | LangChain, LlamaIndex, FAISS, Pinecone, FastAPI | Infrastructure |
+
+---
+
+# 📌 Additional AI/ML Systems
+
+| # | Project | Key Business Question | Domain | Core Focus |
+|---|---------|----------------------|--------|------------|
+| 5 | 💳 [Proactive Defaulter Prediction](https://github.com/biplobgon/proactive-defaulter-flagging-system) | Which customers are at risk of defaulting, and how can we intervene early? | FinTech | Risk Intelligence |
+| 6 | 📊 [Marketing Mix Modeling](https://github.com/biplobgon/marketing-mix-modelling) | How does each marketing channel contribute to sales, and where should we allocate budget? | Marketing | Media Optimization |
+| 7 | 🛒 [Product Recommendation Engine](https://github.com/biplobgon/product-recommendation-system) | What products should we recommend to maximize engagement and conversions? | E-Commerce | Personalization |
+| 8 | 🎮 [Matchmaking System](https://github.com/biplobgon/matchmaking-system) | How do we create fair, skill-balanced matches to maximize player satisfaction? | Gaming | Reinforcement Learning |
+| 9 | 🛡️ Toxicity Detection | How can we automatically detect toxic behavior in real-time for a healthy community? | Gaming | NLP Moderation |
+| 10 | 🔮 [Next Purchase Prediction](https://github.com/biplobgon/next-purchase-prediction) | What will customers buy next, and when will they buy it? | Retail | Behavioral Modeling |
+| 11 | 📈 Multi-Touch Attribution | Which customer journey touchpoints drive the most conversions? | Marketing | Attribution Analytics |
+
+---
+
+# 🤖 Enterprise AI Stack
+
+| Category | Technologies |
+|----------|---------------|
+| 🤖 **AI Engineering & Agentic Systems** | ![LangGraph](https://img.shields.io/badge/LangGraph-black) ![LangChain](https://img.shields.io/badge/LangChain-blue) ![LlamaIndex](https://img.shields.io/badge/LlamaIndex-purple) ![CrewAI](https://img.shields.io/badge/CrewAI-red) ![Google_ADK](https://img.shields.io/badge/Google_ADK-green) |
+| 🧠 **LLM & NLP** | ![Transformers](https://img.shields.io/badge/Transformers-yellow) ![HuggingFace](https://img.shields.io/badge/HuggingFace-orange) ![BERT](https://img.shields.io/badge/BERT-black) ![RAG](https://img.shields.io/badge/RAG-grey) ![Embeddings](https://img.shields.io/badge/Embeddings-blue) |
+| 📊 **ML & Statistical Modeling** | ![XGBoost](https://img.shields.io/badge/XGBoost-green) ![PyTorch](https://img.shields.io/badge/PyTorch-red) ![TensorFlow](https://img.shields.io/badge/TensorFlow-orange) ![Forecasting](https://img.shields.io/badge/Forecasting-blue) ![Optimization](https://img.shields.io/badge/Optimization-purple) |
+| 🔍 **Vector Databases & Retrieval** | ![Pinecone](https://img.shields.io/badge/Pinecone-green) ![ChromaDB](https://img.shields.io/badge/ChromaDB-purple) ![FAISS](https://img.shields.io/badge/FAISS-blue) ![Semantic_Search](https://img.shields.io/badge/Semantic_Search-black) |
+| ☁️ **Cloud & Infrastructure** | ![GCP](https://img.shields.io/badge/GCP-blue?logo=google-cloud) ![Vertex_AI](https://img.shields.io/badge/Vertex_AI-blue) ![AWS](https://img.shields.io/badge/AWS-orange) ![Docker](https://img.shields.io/badge/Docker-blue?logo=docker) ![FastAPI](https://img.shields.io/badge/FastAPI-green) ![CI/CD](https://img.shields.io/badge/CI/CD-darkgreen) |
+| 📈 **Data & Big Data** | ![BigQuery](https://img.shields.io/badge/BigQuery-blue) ![PySpark](https://img.shields.io/badge/PySpark-orange) ![Snowflake](https://img.shields.io/badge/Snowflake-blue) ![SQL](https://img.shields.io/badge/SQL-black) |
+| 💻 **Developer Workflow** | ![Git](https://img.shields.io/badge/Git-red) ![GitHub](https://img.shields.io/badge/GitHub-black) ![GitHub_Copilot](https://img.shields.io/badge/GitHub_Copilot-blue) ![Copilot_CLI](https://img.shields.io/badge/Copilot_CLI-blue) ![Claude_Code](https://img.shields.io/badge/Claude_Code-purple) ![OpenCode](https://img.shields.io/badge/OpenCode-blue) ![Cursor](https://img.shields.io/badge/Cursor-black) |
+
+---
+
+# 📊 Enterprise AI Focus Areas
+
+| Area | Focus |
+|------|-------|
+| 🤖 **Agentic AI** | Multi-Agent Systems, Tool-Calling Workflows, Autonomous Reasoning |
+| 🔍 **Retrieval & Search** | Enterprise RAG Pipelines, Semantic Search, Knowledge Extraction |
+| 📈 **Optimization & Forecasting** | Demand Prediction, Pricing Optimization, Resource Allocation |
+| 💼 **Decision Intelligence** | Financial Risk Systems, Business Impact Modeling, Executive Copilots |
+| 📊 **Observability & Eval** | AI Evaluation Frameworks, Performance Monitoring, Quality Metrics |
+| ☁️ **Cloud-Native Infrastructure** | Scalable APIs, CI/CD Pipelines, Production ML Systems |
+| 🎯 **Business Impact** | ROI Measurement, Economic Optimization, Enterprise Integration |
+
+---
+
+# ⚡ Engineering Philosophy
+
+## 🎯 Core Belief
+The future of enterprise AI lies **beyond isolated models** — it's about building intelligent systems that reason, act, and create measurable business impact.
+
+## 🔗 Next-Generation AI Systems Combine
+
+| Pillar | What It Means |
+|--------|---------------|
+| 📐 **Statistical Rigor** | Sound mathematical foundations, rigorous evaluation, principled decision-making |
+| 🤖 **Agentic Reasoning** | AI systems that think, plan, and execute autonomously |
+| 🏗️ **Scalable Infrastructure** | Cloud-native, production-ready, fault-tolerant architectures |
+| 🔎 **Retrieval Systems** | Intelligent knowledge access, semantic understanding, context awareness |
+| ⚙️ **Optimization** | Business objectives translated to machine objectives |
+| 👥 **Human Augmentation** | AI enhancing human judgment, not replacing it |
+
+## 🎨 My Systems Are Built To Be
+
+✅ **Production-Ready** — Battle-tested, observable, resilient  
+✅ **Interpretable** — Explainable decisions, transparent reasoning  
+✅ **Measurable** — Clear metrics, quantifiable impact  
+✅ **Economically Impactful** — ROI-focused, business-aligned  
+✅ **Enterprise-Integrated** — Seamlessly embedded into workflows
 
 ---
 
@@ -36,83 +155,3 @@
 - 💼 **LinkedIn**: [linkedin.com/in/biplobgon](https://linkedin.com/in/biplobgon)
 - 🐦 **X (Twitter)**: [x.com/im_gon](https://x.com/im_gon)
  - 📄 **Resume (PDF)**: [Biplob_Gon_Data_Scientist_Resume.pdf](Biplob_Gon_Data_Scientist_Resume.pdf)
-
----
-
-## 🧩 Domain Expertise
-
-🚗 Automotive AI | 🛒 E-commerce Intelligence | 💳 Fintech Risk | 🎮 Gaming System | 📊 Marketing  
-
----
-
-# 📌 Flagship AI/ML Projects
-
-## 🛒 E-Commerce Systems
-
-| # | Project | Key Business Question | Impact | Tech Stack | Innovation |
-|---|--------|----------------------|--------|------------|------------|
-| 1 | [Pricing Optimization System](https://github.com/biplobgon/pricing-optimization-system) | Optimal product pricing? | Revenue & margin uplift | Elasticity, Regression | Constraint-based pricing |
-| 2 | [Product Recommendation Engine](https://github.com/biplobgon/product-recommendation-system) | What to recommend? | Increased conversions | Collaborative Filtering | Hybrid recommendation |
-| 3 | [Next Purchase Prediction](https://github.com/biplobgon/next-purchase-prediction) | What will user buy next? | Personalization boost | Sequence Models | Journey modeling |
-| 4 | Customer Churn Model | Who will churn? | Retention improvement | XGBoost | Behavioral features |
-
----
-
-## 💳 Fintech AI Systems
-
-| # | Project | Key Business Question | Impact | Tech Stack | Innovation |
-|---|--------|----------------------|--------|------------|------------|
-| 5 | [Proactive Defaulter Prediction](https://github.com/biplobgon/proactive-defaulter-flagging-system) | Who will default? | Reduced credit risk | XGBoost | Early risk detection |
-| 6 | First-Time Buyer Model | Who will convert? | Better targeting | Classification | Propensity modeling |
-
----
-
-## 🎮 Gaming AI Systems
-
-| # | Project | Key Business Question | Impact | Tech Stack | Innovation |
-|---|--------|----------------------|--------|------------|------------|
-| 7 | [Matchmaking System](https://github.com/biplobgon/matchmaking-system) | Fair player matching? | Improved retention | ELO, RL | Multi-objective matchmaking |
-| 8 | Player Churn Prediction | Who will churn? | Retention boost | LSTM, Transformers | Sequence modeling |
-| 9 | In-Game Recommendation | What to recommend? | Monetization uplift | Deep Learning | Context-aware recsys |
-| 10 | Dynamic Pricing System | Optimize game economy? | Revenue optimization | RL + Elasticity | Real-time pricing |
-| 11 | Toxicity Detection | Detect toxic behavior? | Better player experience | BERT, LLM | Moderation pipeline |
-
----
-
-## 📊 Marketing & Analytics
-
-| # | Project | Key Business Question | Impact | Tech Stack | Innovation |
-|---|--------|----------------------|--------|------------|------------|
-| 12 | [Marketing Mix Modeling](https://github.com/biplobgon/marketing-mix-modelling) | What drives sales? | ~25% ROI improvement | Regression, Time-Series | Macro + channel modeling |
-| 13 | Multi-Touch Attribution | Which channels convert? | Better budget allocation | Probabilistic Models | Journey attribution |
-
----
-
-# 🛠️ Tech Stack
-
-### 💻 Languages & Data
-![Python](https://img.shields.io/badge/Python-blue?logo=python)
-![SQL](https://img.shields.io/badge/SQL-black?logo=mysql)
-![PySpark](https://img.shields.io/badge/PySpark-orange?logo=apache-spark)
-
-### 🤖 ML / AI
-![XGBoost](https://img.shields.io/badge/XGBoost-green)
-![PyTorch](https://img.shields.io/badge/PyTorch-red?logo=pytorch)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-orange?logo=tensorflow)
-![Transformers](https://img.shields.io/badge/Transformers-yellow)
-
-### 🧠 GenAI
-![LLM](https://img.shields.io/badge/LLM-black)
-![LangChain](https://img.shields.io/badge/LangChain-blue)
-![RAG](https://img.shields.io/badge/RAG-grey)
-
-### ☁️ Data & MLOps
-![GCP](https://img.shields.io/badge/GCP-blue?logo=google-cloud)
-![BigQuery](https://img.shields.io/badge/BigQuery-blue)
-![Docker](https://img.shields.io/badge/Docker-blue?logo=docker)
-![CI/CD](https://img.shields.io/badge/CI/CD-green)
-
-# ⚡ Philosophy
-
-> "At its core, data science is statistical thinking — understanding variability, uncertainty, and causality. AI is the engineering layer that operationalizes these insights into real-world decision systems."
-

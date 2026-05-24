@@ -29,43 +29,26 @@ Building production-grade AI systems across domains using LLMs, RAG pipelines, f
 
 # 🧠 About Me
 
-I am an Applied AI Engineer and Data Scientist with 5+ years of experience designing enterprise-scale AI systems across Automotive, FinTech, E-Commerce, Marketing, and Decision Intelligence domains.
+I am an **Applied AI Engineer and Data Scientist** with 5+ years of experience designing enterprise-scale AI systems across **Automotive, FinTech, E-Commerce, Marketing, and Decision Intelligence** domains.
 
-My work focuses on:
-- Agentic AI Systems
-- Retrieval-Augmented Generation (RAG)
-- Forecasting & Optimization
-- Statistical Learning
-- Enterprise NLP Systems
-- AI-Driven Decision Intelligence
-- Scalable Cloud-Native ML Infrastructure
+## 🎯 What I Do
 
-Currently working on enterprise Warranty AI systems at Ford Motor Company, contributing to:
-- AI-powered forecasting
-- Warranty optimization
-- Experimentation frameworks
-- Enterprise analytics
-- Agentic AI initiatives
-
-I am particularly interested in building:
-- AI systems that reason and take actions
-- Financial & optimization intelligence systems
-- Multi-agent orchestration frameworks
-- Enterprise RAG architectures
-- Production-grade AI infrastructure
+| Category | Focus Areas |
+|----------|-------------|
+| 🤖 **Core Specializations** | Agentic AI Systems • Retrieval-Augmented Generation (RAG) • Forecasting & Optimization • Statistical Learning • Enterprise NLP Systems • AI-Driven Decision Intelligence • Scalable Cloud-Native ML Infrastructure |
+| 💼 **Current Role** | Enterprise Warranty AI at Ford Motor Company — AI-powered forecasting, Warranty optimization, Experimentation frameworks, Enterprise analytics, Agentic AI initiatives |
+| 🚀 **Passion Projects** | AI systems that reason and take actions • Financial & optimization intelligence systems • Multi-agent orchestration frameworks • Enterprise RAG architectures • Production-grade AI infrastructure |
 
 ---
 
 # ⚡ Core Expertise
 
-🚗 Automotive AI  
-💳 FinTech Risk Intelligence  
-🛒 E-Commerce Decision Systems  
-📊 Marketing Analytics & MMM  
-🤖 Agentic AI & Enterprise GenAI  
-📈 Forecasting & Optimization  
-🧠 NLP & LLM Systems  
-☁️ Cloud-Native AI Infrastructure
+| Domain Expertise | Technical Expertise |
+|---|---|
+| 🚗 **Automotive AI** — Warranty intelligence, failure prediction, vehicle analytics | 🤖 **Agentic AI & Enterprise GenAI** — Multi-agent systems, LLM orchestration, tool-calling |
+| 💳 **FinTech Risk Intelligence** — Credit risk, fraud detection, portfolio analytics | 📈 **Forecasting & Optimization** — Time-series, pricing, demand, resource allocation |
+| 🛒 **E-Commerce Decision Systems** — Personalization, recommendations, conversion optimization | 🧠 **NLP & LLM Systems** — Embeddings, RAG, semantic search, document understanding |
+| 📊 **Marketing Analytics & MMM** — Media mix modeling, attribution, campaign optimization | ☁️ **Cloud-Native AI Infrastructure** — Scalable APIs, ML Ops, production ML systems |
 
 ---
 

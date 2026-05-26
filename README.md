@@ -57,7 +57,7 @@ I am an **Applied AI Engineer and Data Scientist** with 5+ years of experience d
 | # | Project | Key Business Question | Tech Stack | Domain |
 |---|---------|----------------------|------------|--------|
 | 1 | 🚗 [Warranty Intelligence Agent](https://github.com/biplobgon/warranty-intelligence-agent) | How can we reduce warranty costs through intelligent failure pattern detection and predictive forecasting? | LangGraph, LangChain, Vertex AI, Pinecone, FastAPI, BigQuery | Automotive |
-| 2 | 💰 [Financial RAG Research Assistant](https://github.com/biplobgon/financial-rag-assistant) | How can we extract actionable investment insights from unstructured financial documents? | LlamaIndex, LangChain, ChromaDB, FastAPI, HuggingFace | FinTech |
+| 2 | 💰 [Financial RAG Research Assistant](https://github.com/biplobgon/financial-RAG-research-assistant) | How can we extract actionable investment insights from unstructured financial documents? | LlamaIndex, LangChain, ChromaDB, FastAPI, HuggingFace | FinTech |
 | 3 | 📈 [Autonomous Pricing Optimizer](https://github.com/biplobgon/autonomous-pricing-copilot) | What is the optimal price point that maximizes revenue considering elasticity and dynamics? | Python, XGBoost, PyTorch, FastAPI, LLMs, Vector Search | E-Commerce |
 | 4 | 🧠 [Enterprise RAG Template](https://github.com/biplobgon/enterprise-rag-template) | How to build scalable, production-grade retrieval systems for corporate knowledge? | LangChain, LlamaIndex, FAISS, Pinecone, FastAPI | Infrastructure |
 

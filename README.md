@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Biplob Gon</h1>
 
 <h3 align="center">
-🚀 Data Scientist | Applied AI Engineer | Enterprise GenAI Systems | Agentic AI | Decision Intelligence 
+🚀 Senior Data Scientist | Applied AI Engineer | Enterprise GenAI Systems | Agentic AI | Decision Intelligence 
 <h3 align="center">  Automotive • FinTech • E-Commerce • Marketing • Consulting</h3>
 
 <h4 align="center">
